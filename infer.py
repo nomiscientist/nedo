@@ -1,4 +1,6 @@
 """Run inference on a scene specified by a YAML file."""
+import utils.transport
+import utils.session
 import argparse
 from dataclasses import replace
 import json
